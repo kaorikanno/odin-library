@@ -1,0 +1,41 @@
+.form {
+    margin-bottom: 30px;
+}
+
+select {
+    width: 20%;
+}
+
+.buttonDel {
+    background-color: aquamarine;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+
+.bookdiv {
+    margin: 30px;
+    width: 160px;
+    padding: 20px;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: bold;
+}
+.author {
+    font-size: 16px;
+    font-weight: bold;
+}
+.pages {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* color diferente en botón status según read y not read */
+/* poder título en grande, luego autor, luego n° de páginas: 3243242 */
